@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+ここに自由に書き込む
